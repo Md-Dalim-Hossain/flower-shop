@@ -1,5 +1,180 @@
+/* google font */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+.lato {
+  font-family: "Lato", sans-serif;
+  font-style: normal;
+}
+
+/* universal style */
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+/* shared style */
+.button{
+    padding: 15px 30px;
+    background-color: #E55473;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.span{
+    color: #E55473;
+}
+.title{
+    font-size: 40px;
+    font-weight: 800;
+    color: #272727;
+}
+.paragraph{
+    font-size: 14px;
+    line-height: 30px;
+    color: #272727;
+    margin: 15px 0px;
+}
+
+/* banner section style */
+.banner{
+    background-color:  #e5547310;
+    padding: 0px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 178px;
+}
+.banner-title{
+    font-size: 80px;
+    font-weight: 800;
+}
+
+/* future section style */
+.future-section{
+    margin-bottom: 120px;
+}
+.future-description{
+    text-align: center;
+}
+.future-flower{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.flower-1{
+    background-color: #a7216215;
+    padding-top: 50px;
+}
+.flower-2{
+    background-color: #0598a015;
+    padding-top: 43px;
+}
+.flower-3{
+    background-color: #477d1115;
+}
+.flower-1, .flower-2, .flower-3{
+    height: 471px;
+    width: 400px ;
+    border-radius: 200px 200px 0px 0px;
+    text-align: center;
+}
+.flower-detail> h4{
+    text-decoration: underline;
+    text-decoration-color: #272727;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 35px;
+    color: #272727;
+    text-align: center;
+}
+
+/* offer section style */
+.offer-section{
+    margin: 120px 0px;
+    padding: 30px 120px;
+    background-color: #e5547315;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+}
+.our-service{
+    width: 1200px;
+    background-color: #27272715;
+    margin: 0 auto;
+    padding: 80px 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    text-align: center;
+    border-radius: 5px;
+}
+.service > h3{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* social section style */
+.social-section{
+    text-align: center;
+}
+.social-img> img{
+    width: 270px;
+}
+.social-img-head{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.social-img{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    /* justify-content: space-e; */
+}
+
+/* subscribe box style */
+.subscribe-box{
+    background-image: url("../Asset/Rectangle\ 9.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1140px;
+    height: 300px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 120px;
+}
+.subscribe-aria{
+    text-align: center;
+}
+.subscribe-aria> input{
+    width: 350px;
+    padding: 20px;
+    font-size: 15px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+}
+
+/* footer section style */
+.footer{
+    margin-top: 120px;
+    height: 400px;
+    background-color: #272727;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.footer-content > h1{
+    color: rgba(233, 217, 217, 0.842);
+}
+.footer-content > p{
+    color: rgba(233, 217, 217, 0.842);
 }
